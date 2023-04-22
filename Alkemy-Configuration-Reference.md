@@ -1,5 +1,3 @@
-# Alkemy Configuration Reference
-
 By default, Alkemy loads configuration from system properties. The table below describes the currently supported properties and their default values.
 
 | System property | Possible values | Default value | Description |
