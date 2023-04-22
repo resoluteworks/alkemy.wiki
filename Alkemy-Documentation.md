@@ -1,1 +1,1 @@
-* [Configuration reference](https://github.com/cosmin-marginean/alkemy/wiki/Alkemy-Configuration-Reference)
+* [Configuration reference](https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference)
