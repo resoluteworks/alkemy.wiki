@@ -1,6 +1,6 @@
 It's good practice to use a custom `data-*` HTML attribute for element selection, to shield Selenium tests from JS or CSS updates.
 
-Alkemy provides lookup capabilities based on a globally defined test attribute, configured through `alkemy.testSelectorAttribute`(see (Configuration reference)[https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference] for more details). This, in turn, allows changing this attribute name later without affecting the test code.
+Alkemy provides lookup capabilities based on a globally defined test attribute, configured through `alkemy.testSelectorAttribute` which defaults to `data-test-selector` (see (Configuration reference)[https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference] for more details). This, in turn, allows changing this attribute name later without affecting the test code.
 
 Having a page
 ```html
