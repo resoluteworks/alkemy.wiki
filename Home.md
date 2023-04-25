@@ -1,6 +1,7 @@
 ## Contents
 * [Configuration reference](https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference)
 * [Test selector attribute](https://github.com/cosmin-marginean/alkemy/wiki/Test-selector-attribute)
+* [All String selector extensions](https://cosmin-marginean.github.io/alkemy/dokka/alkemy/alkemy/io.alkemy/-alkemy-context/index.html)
 * [WebDriver & WebElement extension functions](https://cosmin-marginean.github.io/alkemy/dokka/alkemy/alkemy/io.alkemy.extensions/index.html)
 * [Assertions](https://cosmin-marginean.github.io/alkemy/dokka/alkemy/alkemy/io.alkemy.assertions/index.html)
 * [API docs](https://cosmin-marginean.github.io/alkemy/dokka/alkemy/)
