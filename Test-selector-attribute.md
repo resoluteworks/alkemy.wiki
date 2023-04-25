@@ -2,7 +2,7 @@ It's good practice to use a custom `data-*` HTML attribute for element selection
 
 Alkemy provides lookup capabilities based on a globally defined test attribute, configured through `alkemy.testSelectorAttribute` which defaults to `data-test-selector`. This, in turn, allows changing this attribute name later without affecting the test code.
 
-See (Configuration reference)[https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference] for more details on system properties.
+See [Configuration reference](https://github.com/cosmin-marginean/alkemy/wiki/Configuration-Reference) for more details on system properties.
 
 Having a page
 ```html
